@@ -11,14 +11,16 @@
           <th>Título</th>
           <th>Plataforma</th>
           <th>Precio</th>
+          <th></th>
         </tr>
       </thead>
       <tbody>
         <% arrayJuegos.forEach(juego => { %>
-          <tr> 
+          <tr>
             <td><%= juego.titulo %></td>
             <td><%= juego.plataforma %></td>
             <td><%= juego.precio.toFixed(2) %> €</td>
+            <td><a class="btn btn-warning btn-sm" href="/juegos/<%= juego.id %>">Ver</a></td>
           </tr>
         <% }) %>
       </tbody>
